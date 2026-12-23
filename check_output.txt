@@ -1,0 +1,10 @@
+K = 1, 8 words, 2 per event, no overlap
+K = 2, 32 words, 4 per event, no overlap
+K = 3, 128 words, 8 per event, no overlap
+K = 4, 512 words, 16 per event, no overlap
+K = 5, 2048 words, 32 per event, no overlap
+K = 6, 8192 words, 64 per event, no overlap
+K = 7, 32768 words, 128 per event, no overlap
+K = 8, 131072 words, 256 per event, no overlap
+Occupation threshold checked for N = 1 to 100
+Noncommuting example X = [[4/7, 1/7], [1/7, 2/7]], X >= P/2
